@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-20",
+  "as_of": "2026-11-27",
   "companies": [
     {
       "symbol": "ADBL",
@@ -9,36 +9,17 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-02",
-      "price_as_of": "2026-11-20",
-      "market_price": 337.8,
-      "pe": 110.75,
-      "pb": 1.45,
+      "price_as_of": "2026-11-27",
+      "market_price": 342,
+      "pe": 112.13,
+      "pb": 1.47,
       "roe": 1.31,
       "net_margin": 3.78,
       "debt_to_equity": 11.65,
-      "dividend_yield": 2.89,
+      "dividend_yield": 2.85,
       "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=adbl_user%2F2026-11-02%2Fmerged_1793589661458.pdf",
       "price_url": "https://www.nepalstock.com/company/detail/397",
       "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/397"
-    },
-    {
-      "symbol": "AHL",
-      "name": "Asian Hydropower Limited",
-      "sector": "Hydro Power",
-      "fiscal_year": "2083-2084",
-      "quarter": "First Quarter",
-      "report_submitted_date": "2026-11-06",
-      "price_as_of": "2026-11-20",
-      "market_price": 390,
-      "pe": 39.16,
-      "pb": 5.02,
-      "roe": 12.81,
-      "net_margin": 10.39,
-      "debt_to_equity": 4.13,
-      "dividend_yield": 0,
-      "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=Asian_Hydropower_Limited%2FReport+Upload%2F2026-11-06%2FAsian+Hydropwoer+Ltd%28AHL%29+1st+quarterly+report+2083-84_1793939212359.pdf",
-      "price_url": "https://www.nepalstock.com/company/detail/9150",
-      "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/9150"
     },
     {
       "symbol": "AHPC",
@@ -47,9 +28,9 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-16",
-      "price_as_of": "2026-11-20",
-      "market_price": 253.2,
-      "pe": 86.12,
+      "price_as_of": "2026-11-27",
+      "market_price": 254,
+      "pe": 86.39,
       "pb": 2.3,
       "roe": 2.67,
       "net_margin": 10.88,
@@ -66,10 +47,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-18",
-      "price_as_of": "2026-11-20",
-      "market_price": 252,
-      "pe": 121.74,
-      "pb": 2.46,
+      "price_as_of": "2026-11-27",
+      "market_price": 253.5,
+      "pe": 122.46,
+      "pb": 2.48,
       "roe": 2.02,
       "net_margin": 3.29,
       "debt_to_equity": 0.85,
@@ -85,10 +66,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-03",
-      "price_as_of": "2026-11-20",
-      "market_price": 483,
-      "pe": 50.16,
-      "pb": 4.2,
+      "price_as_of": "2026-11-27",
+      "market_price": 482.9,
+      "pe": 50.15,
+      "pb": 4.19,
       "roe": 8.36,
       "net_margin": 28.22,
       "debt_to_equity": 5.7,
@@ -104,10 +85,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-07",
-      "price_as_of": "2026-11-20",
-      "market_price": 422.9,
-      "pe": 163.28,
-      "pb": 8.39,
+      "price_as_of": "2026-11-27",
+      "market_price": 419,
+      "pe": 161.78,
+      "pb": 8.32,
       "roe": 5.14,
       "net_margin": 11.06,
       "debt_to_equity": 1.85,
@@ -117,16 +98,35 @@
       "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/9135"
     },
     {
+      "symbol": "CORBL",
+      "name": "Corporate Development Bank Limited",
+      "sector": "Development Banks",
+      "fiscal_year": "2083-2084",
+      "quarter": "First Quarter",
+      "report_submitted_date": "2026-11-02",
+      "price_as_of": "2026-11-27",
+      "market_price": 674.9,
+      "pe": 144.21,
+      "pb": 4.6,
+      "roe": 3.19,
+      "net_margin": 37.17,
+      "debt_to_equity": 3.49,
+      "dividend_yield": 0,
+      "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=corbl_user%2F2026-11-02%2F1ST+Quarter+Report+8384_1793591493940.pdf",
+      "price_url": "https://www.nepalstock.com/company/detail/450",
+      "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/450"
+    },
+    {
       "symbol": "DORDI",
       "name": "Dordi Khola Jal Bidyut Company Limited",
       "sector": "Hydro Power",
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-16",
-      "price_as_of": "2026-11-20",
-      "market_price": 276,
-      "pe": 38.66,
-      "pb": 2.56,
+      "price_as_of": "2026-11-27",
+      "market_price": 283,
+      "pe": 39.64,
+      "pb": 2.62,
       "roe": 6.62,
       "net_margin": 13.71,
       "debt_to_equity": 0.89,
@@ -142,10 +142,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-06",
-      "price_as_of": "2026-11-20",
-      "market_price": 323,
-      "pe": 16150,
-      "pb": 3.4,
+      "price_as_of": "2026-11-27",
+      "market_price": 317.6,
+      "pe": 15880,
+      "pb": 3.34,
       "roe": 0.02,
       "net_margin": 0.06,
       "debt_to_equity": 0.44,
@@ -161,10 +161,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-06",
-      "price_as_of": "2026-11-20",
-      "market_price": 893,
-      "pe": 279.06,
-      "pb": 7.17,
+      "price_as_of": "2026-11-27",
+      "market_price": 890,
+      "pe": 278.13,
+      "pb": 7.15,
       "roe": 2.57,
       "net_margin": 7.25,
       "debt_to_equity": 8.62,
@@ -180,10 +180,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-04",
-      "price_as_of": "2026-11-20",
-      "market_price": 488,
-      "pe": 15.7,
-      "pb": 2.8,
+      "price_as_of": "2026-11-27",
+      "market_price": 489.5,
+      "pe": 15.74,
+      "pb": 2.81,
       "roe": 17.86,
       "net_margin": 62.66,
       "debt_to_equity": 6.28,
@@ -199,10 +199,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-16",
-      "price_as_of": "2026-11-20",
-      "market_price": 562,
-      "pe": 57.35,
-      "pb": 4.19,
+      "price_as_of": "2026-11-27",
+      "market_price": 541,
+      "pe": 55.2,
+      "pb": 4.03,
       "roe": 7.3,
       "net_margin": 5.66,
       "debt_to_equity": 1.38,
@@ -212,35 +212,16 @@
       "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/8045"
     },
     {
-      "symbol": "HBL",
-      "name": "Himalayan Bank Limited",
-      "sector": "Commercial Banks",
-      "fiscal_year": "2082-2083",
-      "quarter": "Fourth Quarter",
-      "report_submitted_date": "2026-08-17",
-      "price_as_of": "2026-11-20",
-      "market_price": 199.6,
-      "pe": 30.43,
-      "pb": 1.12,
-      "roe": 3.7,
-      "net_margin": 13.27,
-      "debt_to_equity": 9.55,
-      "dividend_yield": 0,
-      "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=hbl_user%2F2026-08-17%2FHBL+4rth+QR_1786963936043.pdf",
-      "price_url": "https://www.nepalstock.com/company/detail/134",
-      "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/134"
-    },
-    {
       "symbol": "JBBL",
       "name": "Jyoti Bikas Bank Limited",
       "sector": "Development Banks",
       "fiscal_year": "2082-2083",
       "quarter": "Fourth Quarter",
       "report_submitted_date": "2026-08-12",
-      "price_as_of": "2026-11-20",
-      "market_price": 350,
-      "pe": 15.3,
-      "pb": 2.05,
+      "price_as_of": "2026-11-27",
+      "market_price": 356.9,
+      "pe": 15.6,
+      "pb": 2.09,
       "roe": 13.38,
       "net_margin": 35.75,
       "debt_to_equity": 9.36,
@@ -256,14 +237,14 @@
       "fiscal_year": "2082-2083",
       "quarter": "Fourth Quarter",
       "report_submitted_date": "2026-09-09",
-      "price_as_of": "2026-11-20",
-      "market_price": 469.2,
-      "pe": 20.62,
-      "pb": 2.74,
+      "price_as_of": "2026-11-27",
+      "market_price": 476.5,
+      "pe": 20.95,
+      "pb": 2.79,
       "roe": 13.3,
       "net_margin": 30.94,
       "debt_to_equity": 10.45,
-      "dividend_yield": 3.2,
+      "dividend_yield": 3.15,
       "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=ksbbl_user%2F2026-09-09%2F6140-4th+Quarter+Unaudited+Report+2082-83_1788947995511.pdf",
       "price_url": "https://www.nepalstock.com/company/detail/459",
       "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/459"
@@ -275,36 +256,17 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-06",
-      "price_as_of": "2026-11-20",
-      "market_price": 658,
-      "pe": 93.2,
-      "pb": 3.4,
+      "price_as_of": "2026-11-27",
+      "market_price": 677.9,
+      "pe": 96.02,
+      "pb": 3.5,
       "roe": 3.65,
       "net_margin": 9.07,
       "debt_to_equity": 9.72,
-      "dividend_yield": 2.28,
+      "dividend_yield": 2.21,
       "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=mfil_user%2F2026-11-06%2FMFIL+FY+2083-84+1st+quarter+Unaudited+Financial+Statement_1793960692560.pdf",
       "price_url": "https://www.nepalstock.com/company/detail/516",
       "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/516"
-    },
-    {
-      "symbol": "MHCL",
-      "name": "Molung Hydropower Company Limited",
-      "sector": "Hydro Power",
-      "fiscal_year": "2083-2084",
-      "quarter": "First Quarter",
-      "report_submitted_date": "2026-11-16",
-      "price_as_of": "2026-11-20",
-      "market_price": 292.4,
-      "pe": 55.27,
-      "pb": 3.17,
-      "roe": 5.74,
-      "net_margin": 6.01,
-      "debt_to_equity": 0.56,
-      "dividend_yield": 0,
-      "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=Molung_Hydropower_Company_Limited%2FReport+Upload%2F2026-11-16%2FMolung+1st+Quarterly+2083-84_1794806110266.pdf",
-      "price_url": "https://www.nepalstock.com/company/detail/9158",
-      "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/9158"
     },
     {
       "symbol": "MLBL",
@@ -313,14 +275,14 @@
       "fiscal_year": "2082-2083",
       "quarter": "Fourth Quarter",
       "report_submitted_date": "2026-08-24",
-      "price_as_of": "2026-11-20",
-      "market_price": 363.9,
-      "pe": 26.07,
-      "pb": 2.2,
+      "price_as_of": "2026-11-27",
+      "market_price": 371,
+      "pe": 26.58,
+      "pb": 2.24,
       "roe": 8.44,
       "net_margin": 25.31,
       "debt_to_equity": 7.72,
-      "dividend_yield": 1.04,
+      "dividend_yield": 1.02,
       "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=mlbl_user%2F2026-08-24%2FFinancial+Statement_1787546421420.pdf",
       "price_url": "https://www.nepalstock.com/company/detail/401",
       "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/401"
@@ -332,14 +294,14 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-03",
-      "price_as_of": "2026-11-20",
-      "market_price": 341,
-      "pe": 21.15,
+      "price_as_of": "2026-11-27",
+      "market_price": 340.5,
+      "pe": 21.12,
       "pb": 2.06,
       "roe": 9.73,
       "net_margin": 22.24,
       "debt_to_equity": 9.9,
-      "dividend_yield": 1.37,
+      "dividend_yield": 2.13,
       "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=mnbbl_user%2F2026-11-03%2FMuktinath+Q1+Final_1793684754578.pdf",
       "price_url": "https://www.nepalstock.com/company/detail/474",
       "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/474"
@@ -351,10 +313,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-04",
-      "price_as_of": "2026-11-20",
-      "market_price": 553,
-      "pe": 258.41,
-      "pb": 4.52,
+      "price_as_of": "2026-11-27",
+      "market_price": 560,
+      "pe": 261.68,
+      "pb": 4.58,
       "roe": 1.75,
       "net_margin": 8.38,
       "debt_to_equity": 4.83,
@@ -370,10 +332,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-02",
-      "price_as_of": "2026-11-20",
-      "market_price": 309.4,
-      "pe": 13.66,
-      "pb": 1.06,
+      "price_as_of": "2026-11-27",
+      "market_price": 313.9,
+      "pe": 13.86,
+      "pb": 1.07,
       "roe": 7.73,
       "net_margin": 26.53,
       "debt_to_equity": 10.71,
@@ -389,10 +351,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-02",
-      "price_as_of": "2026-11-20",
-      "market_price": 465.2,
+      "price_as_of": "2026-11-27",
+      "market_price": 461.2,
       "pe": null,
-      "pb": 3.78,
+      "pb": 3.75,
       "roe": -3.13,
       "net_margin": -21.52,
       "debt_to_equity": 4.47,
@@ -408,13 +370,13 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-02",
-      "price_as_of": "2026-11-20",
-      "market_price": 336,
-      "pe": 100.3,
-      "pb": 1.95,
+      "price_as_of": "2026-11-27",
+      "market_price": 265.2,
+      "pe": 79.16,
+      "pb": 1.54,
       "roe": 1.94,
-      "net_margin": 5.15,
-      "debt_to_equity": 14.94,
+      "net_margin": 7.72,
+      "debt_to_equity": 9.62,
       "dividend_yield": 0,
       "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=nica_user%2F2026-11-02%2FQuartely+Report_1793593386686.pdf",
       "price_url": "https://www.nepalstock.com/company/detail/139",
@@ -427,14 +389,14 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-04",
-      "price_as_of": "2026-11-20",
-      "market_price": 277.2,
-      "pe": 11.63,
-      "pb": 1.49,
+      "price_as_of": "2026-11-27",
+      "market_price": 279.1,
+      "pe": 11.71,
+      "pb": 1.5,
       "roe": 12.79,
       "net_margin": 31.48,
       "debt_to_equity": 10.42,
-      "dividend_yield": 2.53,
+      "dividend_yield": 2.51,
       "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=nmb_user%2F2026-11-04%2FQ1_Financial+reports+NMB+Bank_1793774686625.pdf",
       "price_url": "https://www.nepalstock.com/company/detail/238",
       "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/238"
@@ -446,8 +408,8 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-16",
-      "price_as_of": "2026-11-20",
-      "market_price": 332.5,
+      "price_as_of": "2026-11-27",
+      "market_price": 333,
       "pe": null,
       "pb": 5.21,
       "roe": -12.1,
@@ -465,10 +427,10 @@
       "fiscal_year": "2082-2083",
       "quarter": "Fourth Quarter",
       "report_submitted_date": "2026-08-18",
-      "price_as_of": "2026-11-20",
-      "market_price": 311,
-      "pe": 23.26,
-      "pb": 4.44,
+      "price_as_of": "2026-11-27",
+      "market_price": 300.4,
+      "pe": 22.47,
+      "pb": 4.29,
       "roe": 19.1,
       "net_margin": 75.49,
       "debt_to_equity": 8.07,
@@ -484,10 +446,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-16",
-      "price_as_of": "2026-11-20",
-      "market_price": 368.9,
-      "pe": 12.23,
-      "pb": 3.36,
+      "price_as_of": "2026-11-27",
+      "market_price": 382.9,
+      "pe": 12.69,
+      "pb": 3.49,
       "roe": 27.46,
       "net_margin": 20.88,
       "debt_to_equity": 2.34,
@@ -503,10 +465,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-19",
-      "price_as_of": "2026-11-20",
-      "market_price": 311.5,
-      "pe": 225.72,
-      "pb": 2.85,
+      "price_as_of": "2026-11-27",
+      "market_price": 318.5,
+      "pe": 230.8,
+      "pb": 2.91,
       "roe": 1.26,
       "net_margin": 3.64,
       "debt_to_equity": 0.02,
@@ -522,10 +484,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-04",
-      "price_as_of": "2026-11-20",
-      "market_price": 359,
+      "price_as_of": "2026-11-27",
+      "market_price": 356,
       "pe": null,
-      "pb": 4.58,
+      "pb": 4.54,
       "roe": -25.98,
       "net_margin": -57.18,
       "debt_to_equity": 11.01,
@@ -541,10 +503,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-02",
-      "price_as_of": "2026-11-20",
-      "market_price": 186.1,
-      "pe": 18.14,
-      "pb": 1.3,
+      "price_as_of": "2026-11-27",
+      "market_price": 187.8,
+      "pe": 18.3,
+      "pb": 1.31,
       "roe": 7.14,
       "net_margin": 17.92,
       "debt_to_equity": 11.41,
@@ -560,10 +522,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-16",
-      "price_as_of": "2026-11-20",
-      "market_price": 702,
-      "pe": 124.25,
-      "pb": 4.03,
+      "price_as_of": "2026-11-27",
+      "market_price": 687,
+      "pe": 121.59,
+      "pb": 3.94,
       "roe": 3.24,
       "net_margin": 18.88,
       "debt_to_equity": 0.18,
@@ -579,10 +541,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-16",
-      "price_as_of": "2026-11-20",
-      "market_price": 254.2,
+      "price_as_of": "2026-11-27",
+      "market_price": 257,
       "pe": null,
-      "pb": 2.74,
+      "pb": 2.77,
       "roe": -1.7,
       "net_margin": -5.77,
       "debt_to_equity": 0.55,
@@ -598,7 +560,7 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-13",
-      "price_as_of": "2026-11-20",
+      "price_as_of": "2026-11-27",
       "market_price": 164,
       "pe": null,
       "pb": 2.83,
@@ -617,10 +579,10 @@
       "fiscal_year": "2080-2081",
       "quarter": "Fourth Quarter",
       "report_submitted_date": "2024-10-17",
-      "price_as_of": "2026-11-20",
-      "market_price": 400,
-      "pe": 155.04,
-      "pb": 3.89,
+      "price_as_of": "2026-11-27",
+      "market_price": 393.7,
+      "pe": 152.6,
+      "pb": 3.83,
       "roe": 2.51,
       "net_margin": 10.69,
       "debt_to_equity": 7.56,
@@ -636,10 +598,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-05",
-      "price_as_of": "2026-11-20",
-      "market_price": 790,
+      "price_as_of": "2026-11-27",
+      "market_price": 785,
       "pe": null,
-      "pb": 7.99,
+      "pb": 7.94,
       "roe": -3.38,
       "net_margin": -22.26,
       "debt_to_equity": 3.17,
@@ -655,14 +617,14 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-18",
-      "price_as_of": "2026-11-20",
-      "market_price": 383,
-      "pe": 111.01,
-      "pb": 2.48,
+      "price_as_of": "2026-11-27",
+      "market_price": 381,
+      "pe": 110.43,
+      "pb": 2.46,
       "roe": 2.23,
       "net_margin": 5.81,
       "debt_to_equity": 10.09,
-      "dividend_yield": 1.7,
+      "dividend_yield": 1.71,
       "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=sadbl_user%2F2026-11-18%2FSADBL_1795003091135.pdf",
       "price_url": "https://www.nepalstock.com/company/detail/472",
       "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/472"
@@ -674,10 +636,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-15",
-      "price_as_of": "2026-11-20",
-      "market_price": 724.5,
-      "pe": 13.83,
-      "pb": 3.74,
+      "price_as_of": "2026-11-27",
+      "market_price": 754,
+      "pe": 14.39,
+      "pb": 3.89,
       "roe": 27.05,
       "net_margin": 21.06,
       "debt_to_equity": 1.12,
@@ -693,14 +655,14 @@
       "fiscal_year": "2082-2083",
       "quarter": "Fourth Quarter",
       "report_submitted_date": "2026-08-06",
-      "price_as_of": "2026-11-20",
-      "market_price": 406.5,
-      "pe": 15.79,
-      "pb": 2.16,
+      "price_as_of": "2026-11-27",
+      "market_price": 408,
+      "pe": 15.84,
+      "pb": 2.17,
       "roe": 13.67,
       "net_margin": 35.93,
       "debt_to_equity": 10.38,
-      "dividend_yield": 2.46,
+      "dividend_yield": 2.45,
       "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=sanima_user%2F2026-08-06%2F4th+URFQ_Design_size+8x43_1785987477148.pdf",
       "price_url": "https://www.nepalstock.com/company/detail/171",
       "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/171"
@@ -712,10 +674,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-06",
-      "price_as_of": "2026-11-20",
-      "market_price": 533,
-      "pe": 255.02,
-      "pb": 6.18,
+      "price_as_of": "2026-11-27",
+      "market_price": 565,
+      "pe": 270.33,
+      "pb": 6.55,
       "roe": 2.42,
       "net_margin": 6.48,
       "debt_to_equity": 13.01,
@@ -731,14 +693,14 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-04",
-      "price_as_of": "2026-11-20",
-      "market_price": 429,
-      "pe": 22.87,
-      "pb": 2.15,
+      "price_as_of": "2026-11-27",
+      "market_price": 437,
+      "pe": 23.29,
+      "pb": 2.19,
       "roe": 9.4,
       "net_margin": 22.97,
       "debt_to_equity": 11.05,
-      "dividend_yield": 2.33,
+      "dividend_yield": 2.29,
       "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=sbl_user%2F2026-11-04%2FSBL+1st+Quarter+end+Ashwin+2083_Final_1793798029398.pdf",
       "price_url": "https://www.nepalstock.com/company/detail/145",
       "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/145"
@@ -750,10 +712,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-04",
-      "price_as_of": "2026-11-20",
-      "market_price": 365.7,
-      "pe": 42.77,
-      "pb": 3.97,
+      "price_as_of": "2026-11-27",
+      "market_price": 368.4,
+      "pe": 43.09,
+      "pb": 4,
       "roe": 9.27,
       "net_margin": 4.02,
       "debt_to_equity": 3.25,
@@ -769,14 +731,14 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-05",
-      "price_as_of": "2026-11-20",
-      "market_price": 558,
-      "pe": 39.3,
-      "pb": 3.67,
+      "price_as_of": "2026-11-27",
+      "market_price": 577.2,
+      "pe": 40.65,
+      "pb": 3.79,
       "roe": 9.34,
       "net_margin": 25.88,
       "debt_to_equity": 0.04,
-      "dividend_yield": 0.9,
+      "dividend_yield": 0.87,
       "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=shpc_user%2F2026-11-05%2FQuarterly+Report-Sanima+mai+hydro_1793880320450.pdf",
       "price_url": "https://www.nepalstock.com/company/detail/591",
       "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/591"
@@ -788,10 +750,10 @@
       "fiscal_year": "2082-2083",
       "quarter": "Fourth Quarter",
       "report_submitted_date": "2026-08-13",
-      "price_as_of": "2026-11-20",
-      "market_price": 390,
-      "pe": 2166.67,
-      "pb": 4.03,
+      "price_as_of": "2026-11-27",
+      "market_price": 387.9,
+      "pe": 2155,
+      "pb": 4,
       "roe": 0.19,
       "net_margin": 0.61,
       "debt_to_equity": 10.36,
@@ -807,14 +769,14 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-16",
-      "price_as_of": "2026-11-20",
-      "market_price": 573.1,
-      "pe": 97.63,
-      "pb": 4.56,
+      "price_as_of": "2026-11-27",
+      "market_price": 585,
+      "pe": 99.66,
+      "pb": 4.65,
       "roe": 4.67,
       "net_margin": 19.66,
       "debt_to_equity": 0.71,
-      "dividend_yield": 0.77,
+      "dividend_yield": 0.76,
       "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=Supermai_Hydropower_Limited%2FReport+Upload%2F2026-11-16%2FFirst+Upload_1794814369209.pdf",
       "price_url": "https://www.nepalstock.com/company/detail/9148",
       "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/9148"
@@ -826,10 +788,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-06",
-      "price_as_of": "2026-11-20",
-      "market_price": 419.9,
-      "pe": 49.46,
-      "pb": 3.54,
+      "price_as_of": "2026-11-27",
+      "market_price": 424.1,
+      "pe": 49.95,
+      "pb": 3.57,
       "roe": 7.15,
       "net_margin": 4.51,
       "debt_to_equity": 2.62,
@@ -845,10 +807,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-15",
-      "price_as_of": "2026-11-20",
-      "market_price": 202.6,
-      "pe": 51.82,
-      "pb": 3.68,
+      "price_as_of": "2026-11-27",
+      "market_price": 204,
+      "pe": 52.17,
+      "pb": 3.71,
       "roe": 7.11,
       "net_margin": 7.69,
       "debt_to_equity": 2.04,
@@ -858,35 +820,16 @@
       "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/2907"
     },
     {
-      "symbol": "TAMOR",
-      "name": "Sanima Middle Tamor Hydropower Limited",
-      "sector": "Hydro Power",
-      "fiscal_year": "2083-2084",
-      "quarter": "First Quarter",
-      "report_submitted_date": "2026-11-03",
-      "price_as_of": "2026-11-20",
-      "market_price": 591.8,
-      "pe": 45.91,
-      "pb": 4.35,
-      "roe": 9.48,
-      "net_margin": 5.3,
-      "debt_to_equity": 2.1,
-      "dividend_yield": 0.89,
-      "report_url": "https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=Sanima_Middle_Tamor_Hydropower_Limited%2FReport+Upload%2F2026-11-03%2FQuarterly+Report-Sanima+Middle+Tamor_1793703355172.pdf",
-      "price_url": "https://www.nepalstock.com/company/detail/9156",
-      "dividend_url": "https://www.nepalstock.com/api/nots/application/dividend/9156"
-    },
-    {
       "symbol": "TPC",
       "name": "Terhathum Power Company Limited",
       "sector": "Hydro Power",
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-04",
-      "price_as_of": "2026-11-20",
-      "market_price": 378.6,
-      "pe": 11.89,
-      "pb": 3.39,
+      "price_as_of": "2026-11-27",
+      "market_price": 383.5,
+      "pe": 12.04,
+      "pb": 3.44,
       "roe": 28.55,
       "net_margin": 34.88,
       "debt_to_equity": 0.37,
@@ -902,10 +845,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-16",
-      "price_as_of": "2026-11-20",
-      "market_price": 591,
-      "pe": 14.54,
-      "pb": 4.54,
+      "price_as_of": "2026-11-27",
+      "market_price": 597,
+      "pe": 14.69,
+      "pb": 4.58,
       "roe": 31.21,
       "net_margin": 22.33,
       "debt_to_equity": 1.17,
@@ -921,10 +864,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-17",
-      "price_as_of": "2026-11-20",
-      "market_price": 551.9,
-      "pe": 322.75,
-      "pb": 5.13,
+      "price_as_of": "2026-11-27",
+      "market_price": 540.3,
+      "pe": 315.96,
+      "pb": 5.02,
       "roe": 1.59,
       "net_margin": 1.99,
       "debt_to_equity": 0.55,
@@ -940,10 +883,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-16",
-      "price_as_of": "2026-11-20",
-      "market_price": 331,
-      "pe": 36.45,
-      "pb": 2.95,
+      "price_as_of": "2026-11-27",
+      "market_price": 345,
+      "pe": 38,
+      "pb": 3.08,
       "roe": 8.11,
       "net_margin": 23.54,
       "debt_to_equity": 0.53,
@@ -959,10 +902,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-17",
-      "price_as_of": "2026-11-20",
-      "market_price": 190.2,
-      "pe": 24.32,
-      "pb": 3.64,
+      "price_as_of": "2026-11-27",
+      "market_price": 191,
+      "pe": 24.42,
+      "pb": 3.65,
       "roe": 14.95,
       "net_margin": 3.88,
       "debt_to_equity": 6.34,
@@ -978,10 +921,10 @@
       "fiscal_year": "2083-2084",
       "quarter": "First Quarter",
       "report_submitted_date": "2026-11-06",
-      "price_as_of": "2026-11-20",
-      "market_price": 527.8,
-      "pe": 53.58,
-      "pb": 4.11,
+      "price_as_of": "2026-11-27",
+      "market_price": 543.9,
+      "pe": 55.22,
+      "pb": 4.24,
       "roe": 7.68,
       "net_margin": 4.5,
       "debt_to_equity": 1.82,
@@ -995,7 +938,12 @@
     {
       "symbol": "ACLBSL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
+    },
+    {
+      "symbol": "AHL",
+      "sector": "Hydro Power",
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "AKJCL",
@@ -1005,22 +953,22 @@
     {
       "symbol": "ALBSL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "ALICL",
       "sector": "Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "ANLB",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "APHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "API",
@@ -1030,7 +978,7 @@
     {
       "symbol": "AVYAN",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "BANDIPUR",
@@ -1045,27 +993,27 @@
     {
       "symbol": "BBC",
       "sector": "Tradings",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "BEDC",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "BENH",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "BGWT",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "BHCL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "BHDC",
@@ -1080,7 +1028,7 @@
     {
       "symbol": "BJHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "BNHC",
@@ -1090,12 +1038,12 @@
     {
       "symbol": "BNL",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "BNT",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "BPCL",
@@ -1105,12 +1053,12 @@
     {
       "symbol": "BUNGAL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "CBBL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "CFCL",
@@ -1130,17 +1078,17 @@
     {
       "symbol": "CHDC",
       "sector": "Investment",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "CHL",
       "sector": "Hydro Power",
-      "error": "no attached document contains financial statements: tesseract failed: signal: killed: \nrequired financial statement rows were not found after OCR"
+      "error": "no attached document contains financial statements: tesseract failed: signal: killed: \ntesseract failed: signal: killed: "
     },
     {
       "symbol": "CIT",
       "sector": "Investment",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "CITY",
@@ -1150,27 +1098,22 @@
     {
       "symbol": "CKHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "CLI",
       "sector": "Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
-    },
-    {
-      "symbol": "CORBL",
-      "sector": "Development Banks",
-      "error": "no attached document contains financial statements: tesseract failed: signal: killed: "
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "CREST",
       "sector": "Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "CYCL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "CZBIL",
@@ -1180,12 +1123,12 @@
     {
       "symbol": "DDBL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "DHEL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "DHPL",
@@ -1195,12 +1138,12 @@
     {
       "symbol": "DLBS",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "DOLTI",
       "sector": "Hydro Power",
-      "error": "no attached document contains financial statements: tesseract failed: signal: killed: "
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "EBL",
@@ -1210,7 +1153,7 @@
     {
       "symbol": "ECL",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "EDBL",
@@ -1225,17 +1168,17 @@
     {
       "symbol": "ENL",
       "sector": "Investment",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "FMDBL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "FOWAD",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "GBBL",
@@ -1250,12 +1193,12 @@
     {
       "symbol": "GBLBS",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "GCIL",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "GFCL",
@@ -1265,12 +1208,12 @@
     {
       "symbol": "GILB",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "GLBSL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "GLH",
@@ -1280,7 +1223,7 @@
     {
       "symbol": "GMFBS",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "GMFIL",
@@ -1290,12 +1233,17 @@
     {
       "symbol": "GMLI",
       "sector": "Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "HATHY",
       "sector": "Investment",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
+    },
+    {
+      "symbol": "HBL",
+      "sector": "Commercial Banks",
+      "error": "no attached document contains financial statements: tesseract failed: signal: killed: "
     },
     {
       "symbol": "HDHPC",
@@ -1305,12 +1253,12 @@
     {
       "symbol": "HDL",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "HEI",
       "sector": "Non Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "HFIN",
@@ -1325,22 +1273,22 @@
     {
       "symbol": "HIDCL",
       "sector": "Investment",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "HIMSTAR",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "HLBSL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "HLI",
       "sector": "Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "HPPL",
@@ -1350,7 +1298,7 @@
     {
       "symbol": "HRL",
       "sector": "Others",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "HURJA",
@@ -1365,27 +1313,27 @@
     {
       "symbol": "IGI",
       "sector": "Non Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "IHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "ILBS",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "ILI",
       "sector": "Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "JBLB",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "JFL",
@@ -1395,7 +1343,7 @@
     {
       "symbol": "JHAPA",
       "sector": "Others",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "JOSHI",
@@ -1405,12 +1353,12 @@
     {
       "symbol": "JSLBB",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "KAHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "KBL",
@@ -1420,7 +1368,7 @@
     {
       "symbol": "KBSH",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "KDL",
@@ -1430,7 +1378,7 @@
     {
       "symbol": "KHPL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "KKHC",
@@ -1440,7 +1388,7 @@
     {
       "symbol": "KMCDB",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "KPCL",
@@ -1460,12 +1408,12 @@
     {
       "symbol": "LICN",
       "sector": "Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "LLBS",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "LSL",
@@ -1475,22 +1423,22 @@
     {
       "symbol": "MABEL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MAKAR",
       "sector": "Hydro Power",
-      "error": "no attached document contains financial statements: tesseract failed: signal: killed: \nGet \"https://www.nepalstock.com/api/nots/security/fetchFiles?fileLocation=Makar_Jitumaya_Suri_Hydropower_Limited%2FReport+Upload%2F2026-11-02%2FMakar+Jitumaya+Suri+Hydropower+_compressed_1793593765221.pdf\": context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MANDU",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MATRI",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MBJC",
@@ -1500,12 +1448,12 @@
     {
       "symbol": "MBL",
       "sector": "Commercial Banks",
-      "error": "no attached document contains financial statements: tesseract failed: signal: killed: "
+      "error": "no attached document contains financial statements: context deadline exceeded (Client.Timeout or context cancellation while reading body)"
     },
     {
       "symbol": "MCHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MDB",
@@ -1515,12 +1463,12 @@
     {
       "symbol": "MEHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MEL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MEN",
@@ -1530,12 +1478,17 @@
     {
       "symbol": "MEPDL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MERO",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
+    },
+    {
+      "symbol": "MHCL",
+      "sector": "Hydro Power",
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MHL",
@@ -1550,7 +1503,7 @@
     {
       "symbol": "MKCL",
       "sector": "Others",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MKHC",
@@ -1560,7 +1513,7 @@
     {
       "symbol": "MKHL",
       "sector": "Hydro Power",
-      "error": "no attached document contains financial statements: tesseract failed: signal: killed: "
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MKJC",
@@ -1570,32 +1523,32 @@
     {
       "symbol": "MLBBL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MLBS",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MLBSL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MMKJL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MSHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "MSLB",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NABBC",
@@ -1605,17 +1558,17 @@
     {
       "symbol": "NABIL",
       "sector": "Commercial Banks",
-      "error": "no attached document contains financial statements: tesseract failed: signal: killed: "
+      "error": "no attached document contains financial statements: pdftoppm failed: signal: killed: "
     },
     {
       "symbol": "NADEP",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NESDO",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NGPL",
@@ -1635,22 +1588,22 @@
     {
       "symbol": "NICL",
       "sector": "Non Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NICLBSL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NIFRA",
       "sector": "Investment",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NIL",
       "sector": "Non Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NIMB",
@@ -1660,82 +1613,82 @@
     {
       "symbol": "NLG",
       "sector": "Non Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NLIC",
       "sector": "Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NLICL",
       "sector": "Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NLO",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NMBMF",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NMFBS",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NMIC",
       "sector": "Non Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NMLBBL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NRIC",
       "sector": "Others",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NRM",
       "sector": "Others",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NRN",
       "sector": "Investment",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NTC",
       "sector": "Others",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NUBL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "NWCL",
       "sector": "Others",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "OHL",
       "sector": "Hotels And Tourism",
-      "error": "no attached document contains financial statements: tesseract failed: signal: killed: Image too small to scale!! (2x36 vs min width of 3)\nLine cannot be recognized!!\nImage too small to scale!! (2x36 vs min width of 3)\nLine cannot be recognized!!\n\ntesseract failed: signal: killed: "
+      "error": "no attached document contains financial statements: tesseract failed: signal: killed: \ntesseract failed: signal: killed: "
     },
     {
       "symbol": "OMPL",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "PCBL",
@@ -1745,7 +1698,7 @@
     {
       "symbol": "PCIL",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "PMHPL",
@@ -1755,7 +1708,7 @@
     {
       "symbol": "PMLI",
       "sector": "Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "PPCL",
@@ -1765,22 +1718,22 @@
     {
       "symbol": "PRIN",
       "sector": "Non Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "PURE",
       "sector": "Others",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "RAWA",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "RBCL",
       "sector": "Non Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "RFPL",
@@ -1795,22 +1748,22 @@
     {
       "symbol": "RLEL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "RNLI",
       "sector": "Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "RSDC",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "RSML",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "RURU",
@@ -1820,32 +1773,32 @@
     {
       "symbol": "SAGAR",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SAIL",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SALICO",
       "sector": "Non Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SANVI",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SAPIL",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SARBTM",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SBI",
@@ -1855,17 +1808,17 @@
     {
       "symbol": "SCB",
       "sector": "Commercial Banks",
-      "error": "no attached document contains financial statements: tesseract failed: signal: killed: "
+      "error": "no attached document contains financial statements: tesseract failed: context deadline exceeded: "
     },
     {
       "symbol": "SGHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SGIC",
       "sector": "Non Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SHEL",
@@ -1880,7 +1833,7 @@
     {
       "symbol": "SHIVM",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SHL",
@@ -1890,12 +1843,12 @@
     {
       "symbol": "SHLB",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SICL",
       "sector": "Non Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SIFC",
@@ -1910,7 +1863,7 @@
     {
       "symbol": "SIPD",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SJCL",
@@ -1920,47 +1873,47 @@
     {
       "symbol": "SJLIC",
       "sector": "Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SKBBL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SKHEL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SKHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SLBBL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SLBSL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SMATA",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SMB",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SMFBS",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SMHL",
@@ -1970,37 +1923,37 @@
     {
       "symbol": "SMJC",
       "sector": "Hydro Power",
-      "error": "no attached document contains financial statements: tesseract failed: signal: killed: "
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SMPDA",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SNLI",
       "sector": "Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SNORL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SOHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SONA",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SOPL",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SPDL",
@@ -2015,7 +1968,7 @@
     {
       "symbol": "SPIL",
       "sector": "Non Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SPL",
@@ -2025,37 +1978,42 @@
     {
       "symbol": "SRLI",
       "sector": "Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "STC",
       "sector": "Tradings",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SWASTIK",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SWBBL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SWMF",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "SYPNL",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
+    },
+    {
+      "symbol": "TAMOR",
+      "sector": "Hydro Power",
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "TPKHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "TRH",
@@ -2065,32 +2023,32 @@
     {
       "symbol": "TSHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "TTL",
       "sector": "Others",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "TVCL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "UAIL",
       "sector": "Non Life Insurance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "ULBSL",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "ULHC",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "UMRH",
@@ -2105,37 +2063,37 @@
     {
       "symbol": "UNL",
       "sector": "Manufacturing And Processing",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "UNLB",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "USHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "USLB",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "VLBS",
       "sector": "Microfinance",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "VLUCL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     },
     {
       "symbol": "YMHL",
       "sector": "Hydro Power",
-      "error": "nepse: failed to get access token: token update: context deadline exceeded"
+      "error": "context deadline exceeded"
     }
   ]
 }
