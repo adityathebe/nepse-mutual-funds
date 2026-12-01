@@ -81,9 +81,9 @@
       "source_url": "https://garimacapital.com/nav-details",
       "history_url": "https://garimacapital.com/nav/category-data/3",
       "maturity_date": "2035-01-02",
-      "latest_as_of": "2026-11-20",
-      "last_successful_fetch": "2026-11-24T01:11:50Z",
-      "points": 120
+      "latest_as_of": "2026-11-27",
+      "last_successful_fetch": "2026-12-01T04:07:34Z",
+      "points": 122
     },
     {
       "symbol": "H8020",
@@ -106,9 +106,9 @@
       "history_url": "https://himalayaninvest.com/himalayan-large-cap-fund-nav",
       "monthly_history_url": "https://himalayaninvest.com/himalayan-large-cap-fund-nav-monthly",
       "maturity_date": "2035-09-15",
-      "latest_as_of": "2026-11-20",
-      "last_successful_fetch": "2026-11-25T22:42:35Z",
-      "points": 75
+      "latest_as_of": "2026-11-27",
+      "last_successful_fetch": "2026-12-01T04:07:15Z",
+      "points": 76
     },
     {
       "symbol": "KDBY",
@@ -193,9 +193,9 @@
       "source_url": "https://mcl.com.np/mutual-funds/close/mbl-equity-fund",
       "history_url": "https://mcl.com.np/api/v1/public/mutual-funds/mbl-equity-fund",
       "maturity_date": "2037-03-27",
-      "latest_as_of": "2026-11-20",
-      "last_successful_fetch": "2026-11-27T22:17:05Z",
-      "points": 107
+      "latest_as_of": "2026-11-27",
+      "last_successful_fetch": "2026-12-01T04:06:46Z",
+      "points": 108
     },
     {
       "symbol": "MMF1",
@@ -229,9 +229,9 @@
       "source_url": "https://nabilinvest.com.np/investment-banking/mutual-funds/",
       "history_url": "https://nabilinvest.com.np/wp-admin/admin-ajax.php?action=scheme_data_filter\u0026scheme_id=3",
       "maturity_date": "2029-05-31",
-      "latest_as_of": "2026-11-20",
-      "last_successful_fetch": "2026-11-25T22:45:05Z",
-      "points": 478
+      "latest_as_of": "2026-11-27",
+      "last_successful_fetch": "2026-12-01T04:09:45Z",
+      "points": 479
     },
     {
       "symbol": "NBF3",
@@ -386,9 +386,9 @@
       "history_url": "https://nepallifecapital.com.np/samriddhi-yojana-investments",
       "monthly_nav_basis": "bs_month_end_observation",
       "maturity_date": "2036-02-02",
-      "latest_as_of": "2026-11-20",
-      "last_successful_fetch": "2026-11-24T01:11:41Z",
-      "points": 54
+      "latest_as_of": "2026-11-27",
+      "last_successful_fetch": "2026-12-01T04:07:26Z",
+      "points": 55
     },
     {
       "symbol": "PRSF",
@@ -399,8 +399,8 @@
       "history_url": "https://www.prabhucapital.com/adminapi/v1/public/hist-nav?ticker=PRSF",
       "maturity_date": "2032-03-14",
       "latest_as_of": "2026-11-20",
-      "last_successful_fetch": "2026-11-24T01:10:44Z",
-      "points": 237
+      "last_successful_fetch": "2026-12-01T04:06:33Z",
+      "points": 238
     },
     {
       "symbol": "PSF",
@@ -411,8 +411,8 @@
       "history_url": "https://www.prabhucapital.com/adminapi/v1/public/hist-nav?ticker=PSF",
       "maturity_date": "2028-06-21",
       "latest_as_of": "2026-11-20",
-      "last_successful_fetch": "2026-11-24T01:10:44Z",
-      "points": 351
+      "last_successful_fetch": "2026-12-01T04:06:33Z",
+      "points": 352
     },
     {
       "symbol": "RBBF40",
@@ -423,8 +423,8 @@
       "history_url": "https://api.rbbmbl.com.np/api/getSchemeNavs?fund=rbb-focus-40",
       "maturity_date": "2037-11-12",
       "latest_as_of": "2026-11-20",
-      "last_successful_fetch": "2026-11-25T22:42:10Z",
-      "points": 63
+      "last_successful_fetch": "2026-12-01T04:06:52Z",
+      "points": 64
     },
     {
       "symbol": "RMF1",
@@ -435,8 +435,8 @@
       "history_url": "https://api.rbbmbl.com.np/api/getSchemeNavs?fund=rbb-mutual-fund-1",
       "maturity_date": "2028-07-23",
       "latest_as_of": "2026-11-20",
-      "last_successful_fetch": "2026-11-25T22:42:10Z",
-      "points": 276
+      "last_successful_fetch": "2026-12-01T04:06:52Z",
+      "points": 277
     },
     {
       "symbol": "RMF2",
@@ -447,8 +447,8 @@
       "history_url": "https://api.rbbmbl.com.np/api/getSchemeNavs?fund=rbb-mutual-fund-2",
       "maturity_date": "2033-05-21",
       "latest_as_of": "2026-11-20",
-      "last_successful_fetch": "2026-11-25T22:42:10Z",
-      "points": 223
+      "last_successful_fetch": "2026-12-01T04:06:52Z",
+      "points": 224
     },
     {
       "symbol": "RSY",
@@ -459,9 +459,9 @@
       "history_url": "https://api.reliablecapital.com.np/api/nav-charts",
       "monthly_nav_basis": "bs_month_end_observation",
       "maturity_date": "2035-05-02",
-      "latest_as_of": "2026-11-20",
-      "last_successful_fetch": "2026-11-20T21:28:38Z",
-      "points": 86
+      "latest_as_of": "2026-11-27",
+      "last_successful_fetch": "2026-12-01T04:07:17Z",
+      "points": 87
     },
     {
       "symbol": "RSY2",
@@ -472,9 +472,9 @@
       "history_url": "https://api.reliablecapital.com.np/api/nav-chart-2",
       "monthly_nav_basis": "bs_month_end_observation",
       "maturity_date": "2036-06-18",
-      "latest_as_of": "2026-11-20",
-      "last_successful_fetch": "2026-11-20T21:28:38Z",
-      "points": 25
+      "latest_as_of": "2026-11-27",
+      "last_successful_fetch": "2026-12-01T04:07:17Z",
+      "points": 26
     },
     {
       "symbol": "SAEF2",

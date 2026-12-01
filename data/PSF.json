@@ -1815,6 +1815,12 @@
     "frequency": "weekly"
   },
   {
+    "as_of": "2026-11-16",
+    "nav": 12.56,
+    "frequency": "monthly",
+    "source_label": "Kartik"
+  },
+  {
     "as_of": "2026-11-20",
     "nav": 12.5,
     "frequency": "weekly"

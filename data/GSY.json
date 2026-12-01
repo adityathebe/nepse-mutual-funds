@@ -714,9 +714,21 @@
     "frequency": "weekly"
   },
   {
+    "as_of": "2026-11-16",
+    "nav": 10.23,
+    "date_bs": "2083-07-30",
+    "frequency": "monthly"
+  },
+  {
     "as_of": "2026-11-20",
     "nav": 10.14,
     "date_bs": "2083-08-04",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-11-27",
+    "nav": 10.15,
+    "date_bs": "2083-08-11",
     "frequency": "weekly"
   }
 ]
