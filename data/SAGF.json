@@ -1783,5 +1783,12 @@
     "date_bs": "2083-08-04",
     "frequency": "weekly",
     "source_label": "2083-08-04"
+  },
+  {
+    "as_of": "2026-11-27",
+    "nav": 10.11,
+    "date_bs": "2083-08-11",
+    "frequency": "weekly",
+    "source_label": "2083-08-11"
   }
 ]

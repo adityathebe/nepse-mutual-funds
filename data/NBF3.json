@@ -1980,9 +1980,21 @@
     "frequency": "weekly"
   },
   {
+    "as_of": "2026-11-16",
+    "nav": 9.95,
+    "date_bs": "2083-07-30",
+    "frequency": "monthly"
+  },
+  {
     "as_of": "2026-11-20",
     "nav": 9.85,
     "date_bs": "2083-08-04",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-11-27",
+    "nav": 9.87,
+    "date_bs": "2083-08-11",
     "frequency": "weekly"
   }
 ]

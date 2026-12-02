@@ -1618,5 +1618,23 @@
     "nav": 10.78,
     "date_bs": "2083-07-27",
     "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-11-20",
+    "nav": 10.65,
+    "date_bs": "2083-08-04",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-11-27",
+    "nav": 10.68,
+    "date_bs": "2083-08-11",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-11-30",
+    "nav": 10.78,
+    "date_bs": "2083-07-30",
+    "frequency": "monthly"
   }
 ]

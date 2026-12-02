@@ -1510,5 +1510,19 @@
     "date_bs": "2083-07-27",
     "frequency": "weekly",
     "source_label": "27 Kartik 2083"
+  },
+  {
+    "as_of": "2026-11-20",
+    "nav": 9.96,
+    "date_bs": "2083-08-04",
+    "frequency": "weekly",
+    "source_label": "4 Mangsir 2083"
+  },
+  {
+    "as_of": "2026-11-27",
+    "nav": 9.95,
+    "date_bs": "2083-08-11",
+    "frequency": "weekly",
+    "source_label": "11 Mangsir 2083"
   }
 ]

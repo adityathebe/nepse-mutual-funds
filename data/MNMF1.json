@@ -649,20 +649,98 @@
   },
   {
     "as_of": "2026-09-04",
-    "nav": 10.01,
+    "nav": 10,
     "date_bs": "2083-05-19",
     "frequency": "weekly"
   },
   {
+    "as_of": "2026-09-11",
+    "nav": 10.1,
+    "date_bs": "2083-05-26",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-09-16",
+    "nav": 10.11,
+    "date_bs": "2083-05-31",
+    "frequency": "monthly"
+  },
+  {
     "as_of": "2026-09-18",
-    "nav": 10.23,
+    "nav": 10.22,
     "date_bs": "2083-06-02",
     "frequency": "weekly"
   },
   {
     "as_of": "2026-09-25",
-    "nav": 10.12,
+    "nav": 10.11,
     "date_bs": "2083-06-09",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-10-02",
+    "nav": 9.93,
+    "date_bs": "2083-06-16",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-10-09",
+    "nav": 9.95,
+    "date_bs": "2083-06-23",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-10-16",
+    "nav": 10.1,
+    "date_bs": "2083-06-30",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-10-17",
+    "nav": 10.1,
+    "date_bs": "2083-07-01",
+    "frequency": "monthly"
+  },
+  {
+    "as_of": "2026-10-23",
+    "nav": 10.09,
+    "date_bs": "2083-07-07",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-10-30",
+    "nav": 10.28,
+    "date_bs": "2083-07-14",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-11-06",
+    "nav": 10.15,
+    "date_bs": "2083-07-21",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-11-13",
+    "nav": 10.14,
+    "date_bs": "2083-07-28",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-11-16",
+    "nav": 10.14,
+    "date_bs": "2083-08-01",
+    "frequency": "monthly"
+  },
+  {
+    "as_of": "2026-11-20",
+    "nav": 10.01,
+    "date_bs": "2083-08-05",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-11-27",
+    "nav": 10.01,
+    "date_bs": "2083-08-12",
     "frequency": "weekly"
   }
 ]
