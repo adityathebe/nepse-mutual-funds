@@ -147,6 +147,13 @@
     "source_label": "2083-06-30"
   },
   {
+    "as_of": "2026-10-17",
+    "nav": 10.15,
+    "date_bs": "2083-06-31",
+    "frequency": "monthly",
+    "source_label": "2083-06-31"
+  },
+  {
     "as_of": "2026-10-23",
     "nav": 10.15,
     "date_bs": "2083-07-06",
@@ -175,6 +182,13 @@
     "source_label": "2083-07-27"
   },
   {
+    "as_of": "2026-11-16",
+    "nav": 10.2,
+    "date_bs": "2083-07-30",
+    "frequency": "monthly",
+    "source_label": "2083-07-30"
+  },
+  {
     "as_of": "2026-11-20",
     "nav": 10.15,
     "date_bs": "2083-08-04",
@@ -187,5 +201,12 @@
     "date_bs": "2083-08-11",
     "frequency": "weekly",
     "source_label": "2083-08-11"
+  },
+  {
+    "as_of": "2026-12-04",
+    "nav": 10.17,
+    "date_bs": "2083-08-18",
+    "frequency": "weekly",
+    "source_label": "2083-08-18"
   }
 ]

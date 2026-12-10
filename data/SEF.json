@@ -3544,5 +3544,11 @@
     "nav": 10.87,
     "date_bs": "2083-08-11",
     "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-12-04",
+    "nav": 10.87,
+    "date_bs": "2083-08-18",
+    "frequency": "weekly"
   }
 ]

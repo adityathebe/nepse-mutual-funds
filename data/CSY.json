@@ -334,5 +334,12 @@
     "date_bs": "2083-08-04",
     "frequency": "weekly",
     "source_label": "4th Mangsir 2083"
+  },
+  {
+    "as_of": "2026-11-27",
+    "nav": 9.55,
+    "date_bs": "2083-08-11",
+    "frequency": "weekly",
+    "source_label": "11th Mangsir 2083"
   }
 ]

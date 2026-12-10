@@ -45,9 +45,9 @@
       "source_url": "https://www.citizenscapital.com.np/",
       "history_url": "https://www.citizenscapital.com.np/frontapi/en/getMutualFund?schemeId=5",
       "maturity_date": "2036-01-18",
-      "latest_as_of": "2026-11-20",
-      "last_successful_fetch": "2026-12-02T11:58:49Z",
-      "points": 48
+      "latest_as_of": "2026-11-27",
+      "last_successful_fetch": "2026-12-10T04:33:31Z",
+      "points": 49
     },
     {
       "symbol": "GBIMESY2",
@@ -361,9 +361,9 @@
       "source_url": "https://www.nmbcl.com.np/navhistory",
       "history_url": "https://www.nmbcl.com.np/frontapi/en/getMutualFund?schemeId=6",
       "maturity_date": "2035-02-27",
-      "latest_as_of": "2026-11-30",
-      "last_successful_fetch": "2026-12-02T11:57:54Z",
-      "points": 112
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-10T04:28:02Z",
+      "points": 113
     },
     {
       "symbol": "NSIF2",
@@ -473,7 +473,7 @@
       "monthly_nav_basis": "bs_month_end_observation",
       "maturity_date": "2036-06-18",
       "latest_as_of": "2026-12-04",
-      "last_successful_fetch": "2026-12-08T03:09:21Z",
+      "last_successful_fetch": "2026-12-10T04:33:23Z",
       "points": 27
     },
     {
@@ -484,9 +484,9 @@
       "source_url": "https://www.sanimacapital.com/",
       "history_url": "https://www.sanimacapital.com/frontapi/en/fund-data?scheme_id=5",
       "maturity_date": "2036-06-18",
-      "latest_as_of": "2026-11-27",
-      "last_successful_fetch": "2026-12-02T11:59:07Z",
-      "points": 27
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-10T04:33:49Z",
+      "points": 30
     },
     {
       "symbol": "SAGF",
@@ -496,9 +496,9 @@
       "source_url": "https://www.sanimacapital.com/",
       "history_url": "https://www.sanimacapital.com/frontapi/en/fund-data?scheme_id=3",
       "maturity_date": "2033-11-27",
-      "latest_as_of": "2026-11-27",
-      "last_successful_fetch": "2026-12-02T11:59:07Z",
-      "points": 256
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-10T04:33:49Z",
+      "points": 259
     },
     {
       "symbol": "SBCF",
@@ -521,9 +521,9 @@
       "source_url": "https://www.siddharthacapital.com/scheme-reports/nav-details/",
       "history_url": "https://www.siddharthacapital.com/wp-admin/admin-ajax.php?action=scheme_data_filter\u0026scheme_id=1",
       "maturity_date": "2027-11-08",
-      "latest_as_of": "2026-11-27",
-      "last_successful_fetch": "2026-12-02T11:58:03Z",
-      "points": 591
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-10T04:28:12Z",
+      "points": 592
     },
     {
       "symbol": "SEF2",
@@ -533,9 +533,9 @@
       "source_url": "https://www.siddharthacapital.com/scheme-reports/nav-details/",
       "history_url": "https://www.siddharthacapital.com/wp-admin/admin-ajax.php?action=scheme_data_filter\u0026scheme_id=5",
       "maturity_date": "2038-06-18",
-      "latest_as_of": "2026-11-27",
-      "last_successful_fetch": "2026-12-02T11:58:03Z",
-      "points": 28
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-10T04:28:12Z",
+      "points": 29
     },
     {
       "symbol": "SFEF",
@@ -571,9 +571,9 @@
       "source_url": "https://www.siddharthacapital.com/scheme-reports/nav-details/",
       "history_url": "https://www.siddharthacapital.com/wp-admin/admin-ajax.php?action=scheme_data_filter\u0026scheme_id=2",
       "maturity_date": "2029-08-26",
-      "latest_as_of": "2026-11-27",
-      "last_successful_fetch": "2026-12-02T11:58:03Z",
-      "points": 476
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-10T04:28:12Z",
+      "points": 477
     },
     {
       "symbol": "SIGS3",
@@ -583,9 +583,9 @@
       "source_url": "https://www.siddharthacapital.com/scheme-reports/nav-details/",
       "history_url": "https://www.siddharthacapital.com/wp-admin/admin-ajax.php?action=scheme_data_filter\u0026scheme_id=4",
       "maturity_date": "2033-04-30",
-      "latest_as_of": "2026-11-27",
-      "last_successful_fetch": "2026-12-02T11:58:03Z",
-      "points": 234
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-10T04:28:12Z",
+      "points": 235
     },
     {
       "symbol": "SLCF",
@@ -595,9 +595,9 @@
       "source_url": "https://www.sanimacapital.com/",
       "history_url": "https://www.sanimacapital.com/frontapi/en/fund-data?scheme_id=2",
       "maturity_date": "2028-02-23",
-      "latest_as_of": "2026-11-27",
-      "last_successful_fetch": "2026-12-02T11:59:07Z",
-      "points": 372
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-10T04:33:49Z",
+      "points": 375
     }
   ]
 }
