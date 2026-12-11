@@ -2478,5 +2478,60 @@
     "nav": 10.03,
     "date_bs": "2083-06-23",
     "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-10-16",
+    "nav": 10.17,
+    "date_bs": "2083-06-30",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-10-23",
+    "nav": 10.17,
+    "date_bs": "2083-07-06",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-10-30",
+    "nav": 10.42,
+    "date_bs": "2083-07-13",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-11-06",
+    "nav": 10.32,
+    "date_bs": "2083-07-20",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-11-13",
+    "nav": 10.21,
+    "date_bs": "2083-07-27",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-11-16",
+    "nav": 10.22,
+    "date_bs": "2083-07-30",
+    "frequency": "monthly",
+    "source_label": "SFMF MONTHLY NAV KARTIK 2083"
+  },
+  {
+    "as_of": "2026-11-20",
+    "nav": 10.2,
+    "date_bs": "2083-08-04",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-11-27",
+    "nav": 10.27,
+    "date_bs": "2083-08-11",
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-12-04",
+    "nav": 10.19,
+    "date_bs": "2083-08-18",
+    "frequency": "weekly"
   }
 ]

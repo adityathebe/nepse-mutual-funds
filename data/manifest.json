@@ -93,9 +93,9 @@
       "source_url": "https://himalayancapital.com/nav-details",
       "history_url": "https://flowvity.himalayancapital.com/adminapi/v1/public/hist-nav?ticker=H8020",
       "maturity_date": "2033-10-01",
-      "latest_as_of": "2026-11-27",
-      "last_successful_fetch": "2026-12-04T21:38:52Z",
-      "points": 204
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-11T06:49:21Z",
+      "points": 205
     },
     {
       "symbol": "HLICF",
@@ -153,11 +153,11 @@
       "name": "LS Horizon 12",
       "source_url": "https://lscapital.com.np/",
       "history_url": "https://lscapital.com.np/frontapi/en/getMutualFund?schemeId=8",
-      "monthly_history_url": "https://lscapital.com.np/site_uploads/lsh-12-bha-1769036297.pdf",
+      "monthly_history_url": "https://lscapital.com.np/site_uploads/lsh-12-kar-2024260950.pdf",
       "maturity_date": "2038-06-18",
-      "latest_as_of": "2026-10-09",
-      "last_successful_fetch": "2026-10-14T18:12:24Z",
-      "points": 17
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-11T06:49:20Z",
+      "points": 26
     },
     {
       "symbol": "LUK",
@@ -166,11 +166,11 @@
       "name": "Laxmi Unnati Kosh",
       "source_url": "https://lscapital.com.np/",
       "history_url": "https://lscapital.com.np/frontapi/en/getMutualFund?schemeId=6",
-      "monthly_history_url": "https://lscapital.com.np/site_uploads/laxmi-unna-1472636827.pdf",
+      "monthly_history_url": "https://lscapital.com.np/site_uploads/laxmi-unna-527900068.pdf",
       "maturity_date": "2030-08-14",
-      "latest_as_of": "2026-10-09",
-      "last_successful_fetch": "2026-10-12T21:53:38Z",
-      "points": 151
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-11T06:49:20Z",
+      "points": 160
     },
     {
       "symbol": "LVF2",
@@ -179,11 +179,11 @@
       "name": "Laxmi Value Fund II",
       "source_url": "https://lscapital.com.np/",
       "history_url": "https://lscapital.com.np/frontapi/en/getMutualFund?schemeId=7",
-      "monthly_history_url": "https://lscapital.com.np/site_uploads/laxmi-valu-2015491662.pdf",
+      "monthly_history_url": "https://lscapital.com.np/site_uploads/laxmi-valu-571029102.pdf",
       "maturity_date": "2033-09-03",
-      "latest_as_of": "2026-10-09",
-      "last_successful_fetch": "2026-10-12T21:53:38Z",
-      "points": 151
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-11T06:49:20Z",
+      "points": 160
     },
     {
       "symbol": "MBLEF",
@@ -507,11 +507,11 @@
       "name": "Sunrise Blue Chip Fund",
       "source_url": "https://lscapital.com.np/",
       "history_url": "https://lscapital.com.np/frontapi/en/getMutualFund?schemeId=1",
-      "monthly_history_url": "https://lscapital.com.np/site_uploads/sbcf-bhad-1963711431.pdf",
+      "monthly_history_url": "https://lscapital.com.np/site_uploads/sbcf-karti-1516165233.pdf",
       "maturity_date": "2031-03-26",
-      "latest_as_of": "2026-10-09",
-      "last_successful_fetch": "2026-10-12T21:53:38Z",
-      "points": 325
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-11T06:49:20Z",
+      "points": 334
     },
     {
       "symbol": "SEF",
@@ -544,11 +544,11 @@
       "name": "Sunrise Focused Equity Fund",
       "source_url": "https://lscapital.com.np/",
       "history_url": "https://lscapital.com.np/frontapi/en/getMutualFund?schemeId=3",
-      "monthly_history_url": "https://lscapital.com.np/site_uploads/sfef-bhadr-1873170656.pdf",
+      "monthly_history_url": "https://lscapital.com.np/site_uploads/sfef-karti-1411008346.pdf",
       "maturity_date": "2032-02-12",
-      "latest_as_of": "2026-10-09",
-      "last_successful_fetch": "2026-10-12T21:53:38Z",
-      "points": 205
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-11T06:49:20Z",
+      "points": 214
     },
     {
       "symbol": "SFMF",
@@ -557,11 +557,11 @@
       "name": "Sunrise First Mutual Fund",
       "source_url": "https://lscapital.com.np/",
       "history_url": "https://lscapital.com.np/frontapi/en/getMutualFund?schemeId=2",
-      "monthly_history_url": "https://lscapital.com.np/site_uploads/sfmf-bhad-2057143974.pdf",
+      "monthly_history_url": "https://lscapital.com.np/site_uploads/sfmf-karti-1334731859.pdf",
       "maturity_date": "2029-11-04",
-      "latest_as_of": "2026-10-09",
-      "last_successful_fetch": "2026-10-12T21:53:38Z",
-      "points": 413
+      "latest_as_of": "2026-12-04",
+      "last_successful_fetch": "2026-12-11T06:49:20Z",
+      "points": 422
     },
     {
       "symbol": "SIGS2",
