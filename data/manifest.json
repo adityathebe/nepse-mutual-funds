@@ -81,9 +81,9 @@
       "source_url": "https://garimacapital.com/nav-details",
       "history_url": "https://garimacapital.com/nav/category-data/3",
       "maturity_date": "2035-01-02",
-      "latest_as_of": "2026-12-04",
-      "last_successful_fetch": "2026-12-08T03:09:37Z",
-      "points": 123
+      "latest_as_of": "2026-12-11",
+      "last_successful_fetch": "2026-12-14T05:15:16Z",
+      "points": 124
     },
     {
       "symbol": "H8020",
@@ -193,9 +193,9 @@
       "source_url": "https://mcl.com.np/mutual-funds/close/mbl-equity-fund",
       "history_url": "https://mcl.com.np/api/v1/public/mutual-funds/mbl-equity-fund",
       "maturity_date": "2037-03-27",
-      "latest_as_of": "2026-12-04",
-      "last_successful_fetch": "2026-12-08T03:08:48Z",
-      "points": 109
+      "latest_as_of": "2026-12-11",
+      "last_successful_fetch": "2026-12-14T05:14:23Z",
+      "points": 110
     },
     {
       "symbol": "MMF1",
