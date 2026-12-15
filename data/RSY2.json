@@ -133,5 +133,10 @@
     "as_of": "2026-12-04",
     "nav": 10.04,
     "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-12-11",
+    "nav": 10,
+    "frequency": "weekly"
   }
 ]
