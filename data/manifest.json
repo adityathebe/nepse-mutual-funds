@@ -229,9 +229,9 @@
       "source_url": "https://nabilinvest.com.np/investment-banking/mutual-funds/",
       "history_url": "https://nabilinvest.com.np/wp-admin/admin-ajax.php?action=scheme_data_filter\u0026scheme_id=3",
       "maturity_date": "2029-05-31",
-      "latest_as_of": "2026-12-04",
-      "last_successful_fetch": "2026-12-08T03:11:53Z",
-      "points": 481
+      "latest_as_of": "2026-12-11",
+      "last_successful_fetch": "2026-12-16T06:50:37Z",
+      "points": 482
     },
     {
       "symbol": "NBF3",
@@ -241,9 +241,9 @@
       "source_url": "https://nabilinvest.com.np/investment-banking/mutual-funds/",
       "history_url": "https://nabilinvest.com.np/wp-admin/admin-ajax.php?action=scheme_data_filter\u0026scheme_id=4",
       "maturity_date": "2031-09-23",
-      "latest_as_of": "2026-12-04",
-      "last_successful_fetch": "2026-12-08T03:11:53Z",
-      "points": 334
+      "latest_as_of": "2026-12-11",
+      "last_successful_fetch": "2026-12-16T06:50:37Z",
+      "points": 335
     },
     {
       "symbol": "NIBLGF",
