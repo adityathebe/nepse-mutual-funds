@@ -3556,5 +3556,11 @@
     "nav": 10.83,
     "date_bs": "2083-08-25",
     "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-12-15",
+    "nav": 10.82,
+    "date_bs": "2083-08-29",
+    "frequency": "monthly"
   }
 ]

@@ -93,9 +93,9 @@
       "source_url": "https://himalayancapital.com/nav-details",
       "history_url": "https://flowvity.himalayancapital.com/adminapi/v1/public/hist-nav?ticker=H8020",
       "maturity_date": "2033-10-01",
-      "latest_as_of": "2026-12-04",
-      "last_successful_fetch": "2026-12-11T06:49:21Z",
-      "points": 205
+      "latest_as_of": "2026-12-11",
+      "last_successful_fetch": "2026-12-17T18:39:50Z",
+      "points": 206
     },
     {
       "symbol": "HLICF",
@@ -521,9 +521,9 @@
       "source_url": "https://www.siddharthacapital.com/scheme-reports/nav-details/",
       "history_url": "https://www.siddharthacapital.com/wp-admin/admin-ajax.php?action=scheme_data_filter\u0026scheme_id=1",
       "maturity_date": "2027-11-08",
-      "latest_as_of": "2026-12-11",
-      "last_successful_fetch": "2026-12-15T10:59:20Z",
-      "points": 593
+      "latest_as_of": "2026-12-15",
+      "last_successful_fetch": "2026-12-17T18:36:34Z",
+      "points": 594
     },
     {
       "symbol": "SEF2",
@@ -533,9 +533,9 @@
       "source_url": "https://www.siddharthacapital.com/scheme-reports/nav-details/",
       "history_url": "https://www.siddharthacapital.com/wp-admin/admin-ajax.php?action=scheme_data_filter\u0026scheme_id=5",
       "maturity_date": "2038-06-18",
-      "latest_as_of": "2026-12-11",
-      "last_successful_fetch": "2026-12-15T10:59:20Z",
-      "points": 30
+      "latest_as_of": "2026-12-15",
+      "last_successful_fetch": "2026-12-17T18:36:34Z",
+      "points": 31
     },
     {
       "symbol": "SFEF",
@@ -571,9 +571,9 @@
       "source_url": "https://www.siddharthacapital.com/scheme-reports/nav-details/",
       "history_url": "https://www.siddharthacapital.com/wp-admin/admin-ajax.php?action=scheme_data_filter\u0026scheme_id=2",
       "maturity_date": "2029-08-26",
-      "latest_as_of": "2026-12-11",
-      "last_successful_fetch": "2026-12-15T10:59:20Z",
-      "points": 478
+      "latest_as_of": "2026-12-15",
+      "last_successful_fetch": "2026-12-17T18:36:34Z",
+      "points": 479
     },
     {
       "symbol": "SIGS3",
@@ -583,9 +583,9 @@
       "source_url": "https://www.siddharthacapital.com/scheme-reports/nav-details/",
       "history_url": "https://www.siddharthacapital.com/wp-admin/admin-ajax.php?action=scheme_data_filter\u0026scheme_id=4",
       "maturity_date": "2033-04-30",
-      "latest_as_of": "2026-12-11",
-      "last_successful_fetch": "2026-12-15T10:59:20Z",
-      "points": 236
+      "latest_as_of": "2026-12-15",
+      "last_successful_fetch": "2026-12-17T18:36:34Z",
+      "points": 237
     },
     {
       "symbol": "SLCF",
