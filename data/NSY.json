@@ -397,5 +397,19 @@
     "date_bs": "2083-08-25",
     "frequency": "weekly",
     "source_label": "Nepal Life Samriddhi Lagani Yojana, Mangsir 25, 2083"
+  },
+  {
+    "as_of": "2026-12-15",
+    "nav": 9.69,
+    "date_bs": "2083-08-29",
+    "frequency": "monthly",
+    "source_label": "Nepal Life Samriddhi Lagani Yojana, Mangsir 29, 2083"
+  },
+  {
+    "as_of": "2026-12-15",
+    "nav": 9.69,
+    "date_bs": "2083-08-29",
+    "frequency": "weekly",
+    "source_label": "Nepal Life Samriddhi Lagani Yojana, Mangsir 29, 2083"
   }
 ]
