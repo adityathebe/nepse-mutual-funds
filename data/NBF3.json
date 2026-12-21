@@ -2008,5 +2008,11 @@
     "nav": 9.78,
     "date_bs": "2083-08-25",
     "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-12-18",
+    "nav": 9.69,
+    "date_bs": "2083-09-03",
+    "frequency": "weekly"
   }
 ]
