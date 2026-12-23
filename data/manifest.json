@@ -9,9 +9,9 @@
       "source_url": "https://www.citizenscapital.com.np/",
       "history_url": "https://www.citizenscapital.com.np/frontapi/en/getMutualFund?schemeId=3",
       "maturity_date": "2033-05-14",
-      "latest_as_of": "2026-12-04",
-      "last_successful_fetch": "2026-12-22T20:01:29Z",
-      "points": 219
+      "latest_as_of": "2026-12-11",
+      "last_successful_fetch": "2026-12-23T19:42:51Z",
+      "points": 220
     },
     {
       "symbol": "CMF1",
@@ -386,9 +386,9 @@
       "history_url": "https://nepallifecapital.com.np/samriddhi-yojana-investments",
       "monthly_nav_basis": "bs_month_end_observation",
       "maturity_date": "2036-02-02",
-      "latest_as_of": "2026-12-15",
-      "last_successful_fetch": "2026-12-18T18:22:14Z",
-      "points": 59
+      "latest_as_of": "2026-12-18",
+      "last_successful_fetch": "2026-12-23T19:42:53Z",
+      "points": 60
     },
     {
       "symbol": "PRSF",

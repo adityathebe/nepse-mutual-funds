@@ -1531,5 +1531,12 @@
     "date_bs": "2083-08-18",
     "frequency": "weekly",
     "source_label": "18 Mangshir 2083"
+  },
+  {
+    "as_of": "2026-12-11",
+    "nav": 9.78,
+    "date_bs": "2083-08-25",
+    "frequency": "weekly",
+    "source_label": "25 Mangshir 2083"
   }
 ]
