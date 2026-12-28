@@ -820,5 +820,11 @@
     "nav": 9.7,
     "date_bs": "2083-08-25",
     "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-12-18",
+    "nav": 9.6,
+    "date_bs": "2083-09-03",
+    "frequency": "weekly"
   }
 ]
