@@ -1175,5 +1175,21 @@
     "as_of": "2026-12-11",
     "nav": 10.22,
     "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-12-15",
+    "nav": 10.12,
+    "frequency": "monthly",
+    "source_label": "Mangsir 2083"
+  },
+  {
+    "as_of": "2026-12-18",
+    "nav": 10.07,
+    "frequency": "weekly"
+  },
+  {
+    "as_of": "2026-12-25",
+    "nav": 10.07,
+    "frequency": "weekly"
   }
 ]
