@@ -205,9 +205,9 @@
       "source_url": "https://nimbacecapital.com/services/mutual-funds/nav-nibl-mega-mutual-fund/",
       "history_url": "https://nimbacecapital.com/wp-admin/admin-ajax.php?action=load_mutual_fund_table\u0026mutual_fund=mega-mutual-fund-nav",
       "maturity_date": "2031-09-08",
-      "latest_as_of": "2026-12-18",
-      "last_successful_fetch": "2026-12-28T23:31:12Z",
-      "points": 140
+      "latest_as_of": "2026-12-25",
+      "last_successful_fetch": "2026-12-31T20:41:19Z",
+      "points": 142
     },
     {
       "symbol": "MNMF1",
@@ -218,8 +218,8 @@
       "history_url": "https://muktinathcapital.com/frontapi/en/mutualfund?slug=muktinath-mutual-fund-1",
       "maturity_date": "2034-12-19",
       "latest_as_of": "2026-12-25",
-      "last_successful_fetch": "2026-12-29T20:58:38Z",
-      "points": 128
+      "last_successful_fetch": "2026-12-31T20:41:47Z",
+      "points": 129
     },
     {
       "symbol": "NBF2",
@@ -253,9 +253,9 @@
       "source_url": "https://nimbacecapital.com/services/mutual-funds/nav-nibl-growth-fund/",
       "history_url": "https://nimbacecapital.com/wp-admin/admin-ajax.php?action=load_mutual_fund_table\u0026mutual_fund=nav-nibl-growth-fund",
       "maturity_date": "2033-01-17",
-      "latest_as_of": "2026-12-18",
-      "last_successful_fetch": "2026-12-28T23:31:12Z",
-      "points": 138
+      "latest_as_of": "2026-12-25",
+      "last_successful_fetch": "2026-12-31T20:41:19Z",
+      "points": 140
     },
     {
       "symbol": "NIBLSTF",
@@ -265,9 +265,9 @@
       "source_url": "https://nimbacecapital.com/services/mutual-funds/nav-nibl-stable-fund/",
       "history_url": "https://nimbacecapital.com/wp-admin/admin-ajax.php?action=load_mutual_fund_table\u0026mutual_fund=nav-nibl-stable-fund",
       "maturity_date": "2036-02-07",
-      "latest_as_of": "2026-12-18",
-      "last_successful_fetch": "2026-12-28T23:31:12Z",
-      "points": 137
+      "latest_as_of": "2026-12-25",
+      "last_successful_fetch": "2026-12-31T20:41:19Z",
+      "points": 139
     },
     {
       "symbol": "NIBSF2",
@@ -277,9 +277,9 @@
       "source_url": "https://nimbacecapital.com/services/mutual-funds/nav-samriddhi-fund-ii/",
       "history_url": "https://nimbacecapital.com/wp-admin/admin-ajax.php?action=load_mutual_fund_table\u0026mutual_fund=nibl-samriddhi-fund-2-nav",
       "maturity_date": "2031-05-29",
-      "latest_as_of": "2026-12-18",
-      "last_successful_fetch": "2026-12-28T23:31:12Z",
-      "points": 138
+      "latest_as_of": "2026-12-25",
+      "last_successful_fetch": "2026-12-31T20:41:19Z",
+      "points": 140
     },
     {
       "symbol": "NICBF",
@@ -362,8 +362,8 @@
       "history_url": "https://www.nmbcl.com.np/frontapi/en/getMutualFund?schemeId=6",
       "maturity_date": "2035-02-27",
       "latest_as_of": "2026-12-25",
-      "last_successful_fetch": "2026-12-29T20:57:14Z",
-      "points": 116
+      "last_successful_fetch": "2026-12-31T20:40:38Z",
+      "points": 117
     },
     {
       "symbol": "NSIF2",
@@ -374,8 +374,8 @@
       "history_url": "https://www.nmbcl.com.np/frontapi/en/getMutualFund?schemeId=5",
       "maturity_date": "2032-09-01",
       "latest_as_of": "2026-12-25",
-      "last_successful_fetch": "2026-12-29T20:57:14Z",
-      "points": 277
+      "last_successful_fetch": "2026-12-31T20:40:38Z",
+      "points": 278
     },
     {
       "symbol": "NSY",
@@ -473,7 +473,7 @@
       "monthly_nav_basis": "bs_month_end_observation",
       "maturity_date": "2036-06-18",
       "latest_as_of": "2026-12-25",
-      "last_successful_fetch": "2026-12-29T20:58:08Z",
+      "last_successful_fetch": "2026-12-31T20:41:24Z",
       "points": 30
     },
     {
