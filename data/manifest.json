@@ -169,8 +169,8 @@
       "monthly_history_url": "https://lscapital.com.np/site_uploads/laxmi-unna-527900068.pdf",
       "maturity_date": "2030-08-14",
       "latest_as_of": "2026-12-25",
-      "last_successful_fetch": "2026-12-28T23:33:40Z",
-      "points": 162
+      "last_successful_fetch": "2027-01-01T21:03:31Z",
+      "points": 163
     },
     {
       "symbol": "LVF2",
@@ -182,8 +182,8 @@
       "monthly_history_url": "https://lscapital.com.np/site_uploads/laxmi-valu-571029102.pdf",
       "maturity_date": "2033-09-03",
       "latest_as_of": "2026-12-25",
-      "last_successful_fetch": "2026-12-28T23:33:40Z",
-      "points": 162
+      "last_successful_fetch": "2027-01-01T21:03:31Z",
+      "points": 163
     },
     {
       "symbol": "MBLEF",
@@ -460,7 +460,7 @@
       "monthly_nav_basis": "bs_month_end_observation",
       "maturity_date": "2035-05-02",
       "latest_as_of": "2026-12-25",
-      "last_successful_fetch": "2026-12-29T20:58:08Z",
+      "last_successful_fetch": "2027-01-01T21:01:01Z",
       "points": 91
     },
     {
